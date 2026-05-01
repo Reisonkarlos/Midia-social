@@ -1,0 +1,32 @@
+<!DOCTYPE html> <!-- Define HTML5 -->
+<html lang="pt-BR"> <!-- Idioma português -->
+<head>
+  <meta charset="UTF-8"> <!-- Suporte a acentos -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsivo -->
+  <title>Grok Social</title> <!-- Nome da aba -->
+
+  <!-- Importa CSS externo -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>Grok Social</h1> <!-- Título do app -->
+</header>
+
+<!-- INPUT DE POST -->
+<section class="nova-postagem">
+  <textarea id="texto" placeholder="O que você está pensando?"></textarea> <!-- Campo de texto -->
+  <button onclick="criarPost()">Publicar</button> <!-- Botão de publicar -->
+</section>
+
+<!-- LISTA DE POSTS -->
+<section id="feed"></section> <!-- Onde os posts vão aparecer -->
+
+<!-- Importa JS -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
